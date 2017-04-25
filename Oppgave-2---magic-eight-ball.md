@@ -1,3 +1,4 @@
+0. Forever: Vis "?"
 1. Velg et tall mellom 0 og 2
 2. Hvis tallet er 0 vis "Ja"
 3. Hvis tallet er 1 vis "Nei"
